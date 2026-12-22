@@ -1,5 +1,5 @@
 # Stage 1: Build executable Spring Boot JAR using Maven + Temurin JDK 21
-FROM maven:3.9-eclipse-temurin-21-alpine AS build
+FROM maven:3.10.2-eclipse-temurin-27-alpine AS build
 WORKDIR /workspace
 
 # Copy pom.xml first to leverage Docker layer caching for Maven dependencies
