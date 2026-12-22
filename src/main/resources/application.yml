@@ -1,0 +1,70 @@
+spring:
+  application:
+    name: sanctions-screening
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/sanctions?reWriteBatchedInserts=true}
+    username: ${DATABASE_USERNAME:sanctions}
+    password: ${DATABASE_PASSWORD:sanctions}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: never
+
+sanctions:
+  ingestion:
+    source-name: OFAC_SDN_XML
+    feed-url: ${OFAC_SDN_URL:https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML}
+    archive-dir: ${INGESTION_ARCHIVE_DIR:data/archive}
+    chunk-size: 500
+    max-drop-ratio: 0.20
+    connect-timeout-seconds: 15
+    read-timeout-seconds: 60
+    scheduled-enabled: ${INGESTION_SCHEDULED_ENABLED:false}
+    cron: ${INGESTION_CRON:0 0 3 * * *}
+  matcher:
+    config-version: v2.0-fuzzy
+    potential-match-threshold: 0.85
+    sorted-token-base-score: 0.95
+    weak-alias-penalty: 0.12
+    dob-match-bonus: 0.05
+    dob-mismatch-penalty: 0.15
+    nationality-match-bonus: 0.03
+    country-match-bonus: 0.02
+    max-matches-returned: 10
+    trigram-similarity-threshold: 0.35
+    max-candidates-per-query: 100
+    unmatched-token-penalty: 0.20
+    min-fuzzy-score-to-return: 0.50
+  observability:
+    max-snapshot-age-hours: ${MAX_SNAPSHOT_AGE_HOURS:48}
+    metrics-refresh-millis: ${METRICS_REFRESH_MILLIS:60000}
+
+logging:
+  level:
+    root: INFO
+    com.fintech.sanctions: DEBUG
+    org.flywaydb: INFO
+    org.springframework.batch: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: always
+      group:
+        liveness:
+          include: livenessState
+        readiness:
+          include: readinessState,db
+  metrics:
+    tags:
+      application: ${spring.application.name}

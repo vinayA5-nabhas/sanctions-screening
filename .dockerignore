@@ -1,0 +1,12 @@
+target/
+data/
+logs/
+.git/
+.github/
+.idea/
+.vscode/
+docs/
+*.md
+*.log
+.DS_Store
+Thumbs.db

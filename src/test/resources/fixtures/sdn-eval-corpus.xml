@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdnList xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML">
+    <publshInformation>
+        <Publish_Date>12/20/2026</Publish_Date>
+        <Record_Count>15</Record_Count>
+    </publshInformation>
+    <sdnEntry>
+        <uid>90001</uid>
+        <firstName>Viktor</firstName>
+        <lastName>Petrov</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>RUSSIA-EO14024</program></programList>
+        <akaList>
+            <aka><uid>91001</uid><type>a.k.a.</type><category>strong</category><firstName>Виктор</firstName><lastName>Петров</lastName></aka>
+            <aka><uid>91002</uid><type>a.k.a.</type><category>weak</category><lastName>Vitya</lastName></aka>
+        </akaList>
+        <addressList><address><uid>92001</uid><country>Russia</country></address></addressList>
+        <nationalityList><nationality><uid>93001</uid><country>Russia</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94001</uid><dateOfBirth>14 Mar 1975</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90002</uid>
+        <lastName>AL-SHAM TRADING CO. LLC</lastName>
+        <sdnType>Entity</sdnType>
+        <programList><program>SDGT</program><program>SYRIA</program></programList>
+        <akaList>
+            <aka><uid>91003</uid><type>a.k.a.</type><category>strong</category><lastName>الشام للتجارة</lastName></aka>
+        </akaList>
+        <addressList><address><uid>92002</uid><country>Syria</country></address></addressList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90003</uid>
+        <firstName>José María</firstName>
+        <lastName>Mendoza-Cruz</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>SDNTK</program></programList>
+        <nationalityList><nationality><uid>93003</uid><country>Mexico</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94003</uid><dateOfBirth>1981</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90004</uid>
+        <firstName>Mohammad</firstName>
+        <lastName>Al-Mansoor</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>SDGT</program></programList>
+        <akaList>
+            <aka><uid>91004</uid><type>a.k.a.</type><category>strong</category><firstName>Muhammad</firstName><lastName>Al Mansur</lastName></aka>
+        </akaList>
+        <nationalityList><nationality><uid>93004</uid><country>Iraq</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94004</uid><dateOfBirth>02 Jan 1969</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90005</uid>
+        <lastName>BANK MELLI IRAN</lastName>
+        <sdnType>Entity</sdnType>
+        <programList><program>IRAN</program><program>SDGT</program></programList>
+        <addressList><address><uid>92005</uid><country>Iran</country></address></addressList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90006</uid>
+        <firstName>Aleksandr</firstName>
+        <lastName>Volkov</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>RUSSIA-EO14024</program></programList>
+        <akaList>
+            <aka><uid>91006</uid><type>a.k.a.</type><category>strong</category><firstName>Александр</firstName><lastName>Волков</lastName></aka>
+        </akaList>
+        <nationalityList><nationality><uid>93006</uid><country>Russia</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94006</uid><dateOfBirth>22 Aug 1978</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90007</uid>
+        <firstName>Hassan</firstName>
+        <lastName>Nasrallah</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>SDGT</program></programList>
+        <nationalityList><nationality><uid>93007</uid><country>Lebanon</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94007</uid><dateOfBirth>31 Aug 1960</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90008</uid>
+        <lastName>PACIFIC MARITIME LOGISTICS LTD</lastName>
+        <sdnType>Entity</sdnType>
+        <programList><program>NPWMD</program></programList>
+        <addressList><address><uid>92008</uid><country>Panama</country></address></addressList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90009</uid>
+        <firstName>François</firstName>
+        <lastName>Müller-Böhm</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>CYBER2</program></programList>
+        <nationalityList><nationality><uid>93009</uid><country>Switzerland</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94009</uid><dateOfBirth>11 Nov 1984</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90010</uid>
+        <firstName>Dmitry</firstName>
+        <lastName>Sokolov</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>RUSSIA-EO14024</program></programList>
+        <nationalityList><nationality><uid>93010</uid><country>Russia</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94010</uid><dateOfBirth>05 May 1972</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90011</uid>
+        <lastName>NORTHERN HORIZON SHIPPING INC</lastName>
+        <sdnType>Entity</sdnType>
+        <programList><program>DPRK3</program></programList>
+        <addressList><address><uid>92011</uid><country>Marshall Islands</country></address></addressList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90012</uid>
+        <firstName>Khalid</firstName>
+        <lastName>Al-Khaled</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>SDGT</program></programList>
+        <nationalityList><nationality><uid>93012</uid><country>Yemen</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94012</uid><dateOfBirth>1970</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90013</uid>
+        <firstName>Carlos Eduardo</firstName>
+        <lastName>Ramírez-Vega</lastName>
+        <sdnType>Individual</sdnType>
+        <programList><program>SDNTK</program></programList>
+        <nationalityList><nationality><uid>93013</uid><country>Colombia</country></nationality></nationalityList>
+        <dateOfBirthList><dateOfBirthItem><uid>94013</uid><dateOfBirth>19 May 1979</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90014</uid>
+        <lastName>GOLDEN CRESCENT PETROLEUM CORP</lastName>
+        <sdnType>Entity</sdnType>
+        <programList><program>IRAN</program></programList>
+        <addressList><address><uid>92014</uid><country>United Arab Emirates</country></address></addressList>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>90015</uid>
+        <lastName>MV BLACK SEA TRADER</lastName>
+        <sdnType>Vessel</sdnType>
+        <programList><program>RUSSIA-EO14024</program></programList>
+    </sdnEntry>
+</sdnList>

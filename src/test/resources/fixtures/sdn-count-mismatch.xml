@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdnList xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML">
+    <publshInformation>
+        <Publish_Date>12/21/2026</Publish_Date>
+        <Record_Count>10</Record_Count>
+    </publshInformation>
+    <sdnEntry>
+        <uid>10001</uid>
+        <firstName>Viktor</firstName>
+        <lastName>Petrov</lastName>
+        <sdnType>Individual</sdnType>
+    </sdnEntry>
+    <sdnEntry>
+        <uid>10002</uid>
+        <lastName>AL-SHAM TRADING CO. LLC</lastName>
+        <sdnType>Entity</sdnType>
+    </sdnEntry>
+</sdnList>

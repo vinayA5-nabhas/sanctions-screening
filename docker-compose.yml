@@ -1,0 +1,54 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sanctions-postgres
+    environment:
+      POSTGRES_DB: sanctions
+      POSTGRES_USER: sanctions
+      POSTGRES_PASSWORD: sanctions
+    ports:
+      - "5432:5432"
+    volumes:
+      - sanctions_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sanctions -d sanctions"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Optional: launch containerized app alongside Postgres via `docker compose --profile full up --build -d`
+  app:
+    profiles: ["full"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sanctions-app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      DATABASE_URL: jdbc:postgresql://postgres:5432/sanctions?reWriteBatchedInserts=true
+      DATABASE_USERNAME: sanctions
+      DATABASE_PASSWORD: sanctions
+    ports:
+      - "8080:8080"
+    volumes:
+      - sanctions_archive:/app/data/archive
+
+  # Optional: launch Prometheus scraper via `docker compose --profile full --profile monitoring up --build -d`
+  prometheus:
+    profiles: ["monitoring"]
+    image: prom/prometheus:latest
+    container_name: sanctions-prometheus
+    depends_on:
+      - app
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alert-rules.yml:/etc/prometheus/alert-rules.yml:ro
+
+volumes:
+  sanctions_pgdata:
+  sanctions_archive:

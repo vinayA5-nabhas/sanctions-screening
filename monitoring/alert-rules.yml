@@ -1,0 +1,28 @@
+groups:
+  - name: sanctions-screening
+    rules:
+      - alert: SanctionsSnapshotMissing
+        expr: sanctions_snapshot_active_id < 0
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "No active OFAC sanctions snapshot loaded"
+          description: "The service has no ACTIVE sanctions snapshot in PostgreSQL. Trigger POST /api/v1/ingestion/run."
+
+      - alert: SanctionsSnapshotStale
+        expr: sanctions_snapshot_active_age_seconds > 172800
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Active OFAC sanctions snapshot is older than 48 hours"
+          description: "Active snapshot age is {{ $value }} seconds (> 48h). Check scheduled ingestion logs and feed connectivity."
+
+      - alert: SanctionsIngestionFailed
+        expr: increase(sanctions_ingestion_runs_total{status="FAILED"}[1h]) > 0
+        labels:
+          severity: warning
+        annotations:
+          summary: "OFAC sanctions ingestion job failed"
+          description: "At least one ingestion run failed in the last hour. The previous snapshot remains active."
