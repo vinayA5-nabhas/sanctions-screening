@@ -11,7 +11,7 @@ COPY src ./src
 RUN mvn -B -q package -DskipTests
 
 # Stage 2: Minimal non-root runtime image with Temurin JRE 21
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 
 # Create a dedicated non-root user and writable directories for raw feed archives and rotating logs
